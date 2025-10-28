@@ -1,0 +1,34 @@
+
+[
+  {
+    "id": "reminder_001",
+    "recipient_email": "user1@example.com",
+    "subject": "Meeting Reminder: Project Alpha",
+    "message": "Don't forget the Project Alpha meeting tomorrow at 10 AM.",
+    "schedule_time": "2025-11-01T09:00:00Z",
+    "sent_status": false,
+    "frequency": "once",
+    "created_at": "2025-10-28T14:30:00Z"
+  },
+  {
+    "id": "reminder_002",
+    "recipient_email": "user2@example.com",
+    "subject": "Weekly Report Deadline",
+    "message": "Your weekly report is due by end of day Friday.",
+    "schedule_time": "2025-11-03T17:00:00Z",
+    "sent_status": false,
+    "frequency": "weekly",
+    "created_at": "2025-10-28T15:00:00Z"
+  },
+  {
+    "id": "reminder_003",
+    "recipient_email": "user3@example.com",
+    "subject": "Birthday Wish",
+    "message": "Happy Birthday!",
+    "schedule_time": "2025-11-05T08:00:00Z",
+    "sent_status": false,
+    "frequency": "yearly",
+    "created_at": "2025-10-28T16:00:00Z"
+  }
+]
+
